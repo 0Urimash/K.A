@@ -1,0 +1,102 @@
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #fff 15%, #de50ba 60%, #31a7d1 90%) fixed;
+}
+
+.navbar,
+footer {
+    background: linear-gradient(133deg, #fff13d, #fff);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #222;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.navbar-brand img {
+    object-fit: contain;
+}
+
+.nav-link {
+    color: #222;
+}
+
+.nav-link:hover {
+    color: #c83da5;
+}
+
+main {
+    flex: 1;
+}
+
+.page-heading h1 {
+    font-weight: 700;
+}
+
+.admin-badge {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    color: #70205c;
+    background: #f8d7f0;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.admin-card {
+    padding: 24px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.login-card {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.btn-admin {
+    color: #fff;
+    background-color: #c83da5;
+    border-color: #c83da5;
+}
+
+.btn-admin:hover,
+.btn-admin:focus {
+    color: #fff;
+    background-color: #a92c89;
+    border-color: #a92c89;
+}
+
+#admin-product-list:not(:empty) {
+    margin-top: 12px;
+}
+
+footer {
+    margin-top: auto;
+}
+
+@media (max-width: 576px) {
+    .admin-card {
+        padding: 18px;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
